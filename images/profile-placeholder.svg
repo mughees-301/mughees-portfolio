@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#1683ff"/><stop offset="1" stop-color="#4db1ff"/></linearGradient></defs>
+<rect width="600" height="600" rx="300" fill="#0b1a2d"/><circle cx="300" cy="235" r="112" fill="#d8a27d"/>
+<path d="M190 225c10-115 55-165 130-165 88 0 127 63 111 164-35-28-74-52-123-60-42 43-78 58-118 61z" fill="#202b3a"/>
+<path d="M205 390c22-77 66-111 95-111h0c47 0 84 37 98 111l74 55v115H128V445z" fill="url(#g)"/>
+<path d="M259 284c12 21 71 21 83 0" fill="none" stroke="#8b553d" stroke-width="6" stroke-linecap="round"/>
+<circle cx="258" cy="232" r="8" fill="#1d2734"/><circle cx="342" cy="232" r="8" fill="#1d2734"/>
+<text x="300" y="548" fill="#fff" font-family="Arial" font-size="28" text-anchor="middle" font-weight="700">YOUR PHOTO</text>
+</svg>
